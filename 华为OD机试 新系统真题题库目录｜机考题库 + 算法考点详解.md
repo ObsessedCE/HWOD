@@ -1,5 +1,90 @@
 转载一下CSDN博主最新分享华为OD新系统真题. 原文链接 [华为OD机试 新系统 真题题库目录｜机考题库 + 算法考点详解](https://blog.csdn.net/qq_45776114/article/details/145076776)
 
+# 华为OD机试真题 新系统 11.18
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.18|100分| [华为OD机试真题 新系统 - Token消耗排行榜](https://blog.csdn.net/qq_45776114/article/details/171046498) |排序|
+|11.18|100分| [华为OD机试真题 新系统 - 提交性能异常定位](https://blog.csdn.net/qq_45776114/article/details/171048216) |滑动窗口、单调队列|
+|11.18|200分| [华为OD机试真题 新系统 -  矩阵中最大的同元素矩形面积](https://blog.csdn.net/qq_45776114/article/details/171051653) |枚举|
+
+# 华为OD机试真题 新系统 11.15
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.15|100分| [华为OD机试真题 新系统 -近邻向量检索](https://blog.csdn.net/qq_45776114/article/details/170867039) |排序|
+|11.15|100分| [华为OD机试真题 新系统 - 卡车货物装载](https://blog.csdn.net/qq_45776114/article/details/170868648) |排序、贪心|
+|11.15|200分| [华为OD机试真题 新系统 - 流水线最短总时间](https://blog.csdn.net/qq_45776114/article/details/170895638) |拓扑排序、动态规划|
+
+# 华为OD机试真题 新系统 11.11
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.11|100分| [华为OD机试真题 新系统 - 管线同类区段归并](https://blog.csdn.net/qq_45776114/article/details/170644527) |排序|
+|11.11|100分| [华为OD机试真题 新系统 -工具慢调用均值](https://blog.csdn.net/qq_45776114/article/details/170649728) |排序、前缀和|
+|11.11|200分| [华为OD机试真题 新系统 - 矿区最短开采段](https://blog.csdn.net/qq_45776114/article/details/170663433) |双指针、单调队列|
+
+# 华为OD机试真题 新系统 11.8
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.8|100分| [华为OD机试真题 新系统 - 寻找服务器组的最小差值下标](https://blog.csdn.net/qq_45776114/article/details/170348092) |前缀和|
+|11.8|100分| [华为OD机试真题 新系统 - HTTP 访问日志峰值请求数](https://blog.csdn.net/qq_45776114/article/details/170349095) |滑动窗口|
+|11.8|200分| [华为OD机试真题 新系统 - 订单配送路径规划](https://blog.csdn.net/qq_45776114/article/details/170408237) |状压DP|
+
+# 华为OD机试真题 新系统 11.4
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.4|100分| [华为OD机试真题 新系统 - 汽车出行路线重复检测](https://blog.csdn.net/qq_45776114/article/details/170138425) |滑动窗口|
+|11.4|100分| [华为OD机试真题 新系统 - 河流水系流量评估](https://blog.csdn.net/qq_45776114/article/details/170141472) |栈模拟|
+|11.4|200分| [华为OD机试真题 新系统 - 相机对焦区域最优选择](https://blog.csdn.net/qq_45776114/article/details/170198928) |前缀和|
+
+# 华为OD机试真题 新系统 11.1
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.1|100分| [华为OD机试真题 新系统 - 整理学生编号](https://blog.csdn.net/qq_45776114/article/details/169954385) |模拟|
+|11.1|100分| [华为OD机试真题 新系统 - 获取利润第K大的值](https://blog.csdn.net/qq_45776114/article/details/169956737) |前缀和、枚举|
+|11.1|200分| [华为OD机试真题 新系统 - 山区救援路线规划](https://blog.csdn.net/qq_45776114/article/details/170048165) |DFS|
+
+# 华为OD机试真题 新系统 10.28
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|10.28|100分| [华为OD机试真题 新系统 - 消息传播统计](https://blog.csdn.net/qq_45776114/article/details/169948243) |BFS|
+|10.28|100分| [华为OD机试真题 新系统 - 智能日志规则匹配器](https://blog.csdn.net/qq_45776114/article/details/169949778) |栈模拟|
+|10.28|200分| [华为OD机试真题 新系统 -  AI推理任务并行额度](https://blog.csdn.net/qq_45776114/article/details/169950662) |单调栈|
+
+# 华为OD机试真题 新系统 10.25
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|10.25|100分| [华为OD机试真题 新系统 - 乘车顺序](https://blog.csdn.net/qq_45776114/article/details/169850789) |模拟|
+|10.25|100分| [华为OD机试真题 新系统 - 视频流带宽分配](https://blog.csdn.net/qq_45776114/article/details/169944099) |贪心|
+|10.25|200分| [华为OD机试真题 新系统 - 进化长廊展示](https://blog.csdn.net/qq_45776114/article/details/170065390) |递归回溯|
+
+# 华为OD机试真题 新系统 10.21
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|10.21|100分| [华为OD机试真题 新系统 - 深度奇偶前序筛选](https://blog.csdn.net/qq_45776114/article/details/170478872) |二叉树|
+|10.21|100分| [华为OD机试真题 新系统 - 港口运输](https://blog.csdn.net/qq_45776114/article/details/170484991) |贪心|
+|10.21|200分| [华为OD机试真题 新系统 - 货运装载顺序校验](https://blog.csdn.net/qq_45776114/article/details/170492250) |树状数组|
+
+# 华为OD机试真题 新系统 10.18
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|10.18|100分| [华为OD机试真题 新系统 - 物流运输队列调度](https://blog.csdn.net/qq_45776114/article/details/170073246) |模拟|
+|10.18|100分| [华为OD机试真题 新系统 - 小花的AI Workflow设计](https://blog.csdn.net/qq_45776114/article/details/170255065) |动态规划、拓扑排序|
+|10.18|200分| [华为OD机试真题 新系统 - 社区赢手机比赛](https://blog.csdn.net/qq_45776114/article/details/170262916) |动态规划|
+
+# 华为OD机试真题 新系统 10.14
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|10.14|100分| [华为OD机试真题 新系统 - 分组字符串排序](https://blog.csdn.net/qq_45776114/article/details/170776373) |排序|
+|10.14|100分| [华为OD机试真题 新系统 - 物流配送路线规划](https://blog.csdn.net/qq_45776114/article/details/170777246) |模拟|
+|10.14|200分| [华为OD机试真题 新系统 - 模减合并方案数](https://blog.csdn.net/qq_45776114/article/details/170819832) |状压DP|
+
+# 华为OD机试真题 新系统 9.27
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|9.27|100分| [华为OD机试真题 新系统 - 均衡调度](https://blog.csdn.net/qq_45776114/article/details/166757107) |逻辑分析|
+|9.27|100分| [华为OD机试真题 新系统 - 数据中心最佳维护窗口](https://blog.csdn.net/qq_45776114/article/details/166757453) |前缀和、单调队列|
+|9.27| 200分| [华为OD机试真题 新系统 - 坚果巧克力](https://blog.csdn.net/qq_45776114/article/details/166756714) |二分、贪心|
+
+
 # 华为OD机试真题 新系统 9.23
 |日期| 分值 |题目  | 考点 or 实现 |
 |--|--|--|--|

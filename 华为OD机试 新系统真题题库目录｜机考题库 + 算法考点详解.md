@@ -1,6 +1,42 @@
 转载一下CSDN博主最新分享华为OD新系统真题. 原文链接 [华为OD机试 新系统 真题题库目录｜机考题库 + 算法考点详解](https://blog.csdn.net/qq_45776114/article/details/145076776)
 
 
+# 华为OD机试真题 新系统 12.9
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|12.9|100分| [华为OD机考真题 新系统 - 设备ID区间合并](https://blog.csdn.net/qq_45776114/article/details/172185181) |贪心、排序|
+|12.9|100分| [华为OD机考真题 新系统 - 小明养羊](https://blog.csdn.net/qq_45776114/article/details/172188115) |贪心、排序|
+|12.9|200分| [华为OD机考真题 新系统 - 拼豆跳塔](https://blog.csdn.net/qq_45776114/article/details/172192924) |动态规划|
+
+# 华为OD机试真题 新系统 12.6
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|12.6|100分| [华为OD机考真题 新系统 - 公路路灯覆盖](https://blog.csdn.net/qq_45776114/article/details/172003183) |贪心|
+|12.6|100分| [华为OD机考真题 新系统 - Agent推理服务器空闲监控](https://blog.csdn.net/qq_45776114/article/details/172004219) |前缀和|
+|12.6|200分| [华为OD机考真题 新系统 - 球队阵容规划](https://blog.csdn.net/qq_45776114/article/details/172012696) |枚举、动态规划|
+
+# 华为OD机试真题 新系统 12.2
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|12.2|100分| [华为OD机考真题 新系统 - AI大模型任务分片](https://blog.csdn.net/qq_45776114/article/details/171819258) |前缀和、栈|
+|12.2|100分| [华为OD机试真题 新系统 - 代码检视排班](https://blog.csdn.net/qq_45776114/article/details/171821162) |贪心、优先队列|
+|12.2|200分| [华为OD机试真题 新系统 -  受限并行度的流水线调度](https://blog.csdn.net/qq_45776114/article/details/171822894) |拓扑排序、优先队列|
+
+# 华为OD机试真题 新系统 11.29
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.29|100分| [华为OD机考真题 新系统 - 最长稳定监控时段](https://blog.csdn.net/qq_45776114/article/details/171666499) |滑动窗口|
+|11.29|100分| [华为OD机试真题 新系统 - 矿区储量分析](https://blog.csdn.net/qq_45776114/article/details/171669479) |DFS|
+|11.29|200分| [华为OD机试真题 新系统 -  最长连续消息子序列](https://blog.csdn.net/qq_45776114/article/details/171667671) |动态规划|
+
+# 华为OD机试真题 新系统 11.25
+|日期| 分值 |题目  | 考点 or 实现 |
+|--|--|--|--|
+|11.25|100分| [华为OD机考真题 新系统 - 账户流水查询](https://blog.csdn.net/qq_45776114/article/details/171434148) |前缀和、二分|
+|11.25|100分| [华为OD机试真题 新系统 - 魔法树能量收集](https://blog.csdn.net/qq_45776114/article/details/171439569) |BFS、DFS|
+|11.25|200分| [华为OD机试真题 新系统 -  搬家旧物大出清](https://blog.csdn.net/qq_45776114/article/details/171436714) |贪心|
+
+
 # 华为OD机试真题 新系统 11.22
 |日期| 分值 |题目  | 考点 or 实现 |
 |--|--|--|--|
